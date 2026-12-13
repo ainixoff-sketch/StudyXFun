@@ -1,0 +1,6 @@
+{
+  "name": "StudyXFun",
+  "description": "Study Master 9 – CBSE & NCERT Class 9 Learning App (2026–27) for Hindi & English Medium students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
